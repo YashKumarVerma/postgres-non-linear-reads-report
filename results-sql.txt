@@ -1,0 +1,103 @@
+== postgres (PostgreSQL) 16.15 (Debian 16.15-1.pgdg13+2)
+psql:setup.sql:1: NOTICE:  table "txn" does not exist, skipping
+number of transactions actually processed: 210309
+STALE id=9 message_version=497 select_returned=496
+STALE id=10 message_version=974 select_returned=973
+STALE id=9 message_version=1072 select_returned=1071
+STALE id=23 message_version=942 select_returned=941
+STALE id=5 message_version=1388 select_returned=1387
+STALE id=24 message_version=1116 select_returned=1115
+STALE id=9 message_version=1424 select_returned=1423
+STALE id=7 message_version=1204 select_returned=1203
+STALE id=10 message_version=1387 select_returned=1386
+STALE id=31 message_version=1251 select_returned=1250
+STALE id=14 message_version=1809 select_returned=1808
+STALE id=23 message_version=2009 select_returned=2008
+STALE id=13 message_version=2359 select_returned=2358
+STALE id=30 message_version=2406 select_returned=2405
+STALE id=9 message_version=2600 select_returned=2599
+STALE id=11 message_version=2220 select_returned=2219
+STALE id=20 message_version=2106 select_returned=2105
+STALE id=23 message_version=2987 select_returned=2986
+STALE id=14 message_version=3266 select_returned=3265
+STALE id=6 message_version=3566 select_returned=3565
+STALE id=15 message_version=3471 select_returned=3470
+STALE id=20 message_version=3733 select_returned=3732
+STALE id=26 message_version=4335 select_returned=4334
+STALE id=18 message_version=4354 select_returned=4353
+STALE id=15 message_version=4305 select_returned=4304
+STALE id=20 message_version=4797 select_returned=4796
+STALE id=15 message_version=5784 select_returned=5783
+STALE id=22 message_version=6492 select_returned=6491
+pg_recvlogical: error: unexpected termination of replication stream: 
+stale_reads=28
+== postgres (PostgreSQL) 17.11 (Debian 17.11-1.pgdg13+2)
+psql:setup.sql:1: NOTICE:  table "txn" does not exist, skipping
+number of transactions actually processed: 210321
+STALE id=2 message_version=351 select_returned=350
+STALE id=25 message_version=821 select_returned=820
+STALE id=20 message_version=688 select_returned=687
+STALE id=31 message_version=1175 select_returned=1174
+STALE id=16 message_version=1122 select_returned=1121
+STALE id=5 message_version=2249 select_returned=2248
+STALE id=28 message_version=1951 select_returned=1950
+STALE id=3 message_version=2321 select_returned=2320
+STALE id=13 message_version=3082 select_returned=3081
+STALE id=19 message_version=2901 select_returned=2900
+STALE id=5 message_version=3554 select_returned=3553
+STALE id=19 message_version=5199 select_returned=5198
+STALE id=16 message_version=4940 select_returned=4939
+STALE id=31 message_version=6323 select_returned=6322
+pg_recvlogical: error: could not read COPY data: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+pg_recvlogical: disconnected; waiting 5 seconds to try again
+stale_reads=14
+== postgres (PostgreSQL) 18.6 (Debian 18.6-1.pgdg13+2)
+psql:setup.sql:1: NOTICE:  table "txn" does not exist, skipping
+number of transactions actually processed: 210108
+STALE id=1 message_version=594 select_returned=593
+STALE id=10 message_version=689 select_returned=688
+STALE id=29 message_version=1207 select_returned=1206
+STALE id=14 message_version=1228 select_returned=1227
+STALE id=2 message_version=1269 select_returned=1268
+STALE id=12 message_version=1555 select_returned=1554
+STALE id=18 message_version=1993 select_returned=1992
+STALE id=31 message_version=2027 select_returned=2026
+STALE id=10 message_version=2156 select_returned=2155
+STALE id=30 message_version=3097 select_returned=3096
+STALE id=13 message_version=3170 select_returned=3169
+STALE id=13 message_version=3339 select_returned=3338
+STALE id=12 message_version=3088 select_returned=3087
+STALE id=21 message_version=3684 select_returned=3683
+STALE id=25 message_version=4228 select_returned=4227
+STALE id=26 message_version=4906 select_returned=4905
+STALE id=7 message_version=5500 select_returned=5499
+STALE id=32 message_version=5252 select_returned=5251
+STALE id=15 message_version=5522 select_returned=5521
+STALE id=1 message_version=6576 select_returned=6575
+STALE id=27 message_version=6018 select_returned=6017
+pg_recvlogical: error: unexpected termination of replication stream: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+stale_reads=21
+== postgres (PostgreSQL) 19beta4 (Debian 19~beta4-1.pgdg13+1)
+psql:setup.sql:1: NOTICE:  table "txn" does not exist, skipping
+number of transactions actually processed: 209800
+STALE id=24 message_version=1 select_returned=0
+STALE id=18 message_version=2 select_returned=1
+STALE id=27 message_version=19 select_returned=18
+STALE id=17 message_version=1030 select_returned=1029
+STALE id=30 message_version=1275 select_returned=1274
+STALE id=31 message_version=1211 select_returned=1210
+STALE id=8 message_version=1125 select_returned=1124
+STALE id=14 message_version=1277 select_returned=1276
+STALE id=11 message_version=1178 select_returned=1177
+STALE id=21 message_version=3696 select_returned=3695
+STALE id=2 message_version=5700 select_returned=5699
+STALE id=11 message_version=6217 select_returned=6216
+STALE id=23 message_version=6252 select_returned=6251
+pg_recvlogical: error: unexpected termination of replication stream: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+stale_reads=13
